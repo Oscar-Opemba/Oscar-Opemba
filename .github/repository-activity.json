@@ -2,7 +2,7 @@
   "schema_version": 1,
   "workflow": "repository-maintenance",
   "status": "attention",
-  "last_maintenance_run": "2026-10-26T11:09:32Z",
+  "last_maintenance_run": "2026-11-30T16:58:16Z",
   "last_content_change": "2026-08-17T05:51:56Z",
   "content_digest": "sha256:11c1886956a6417bb6caf47a4f78264f56706285f70ee57ab30785b61b2d5dbe",
   "yaml_parser": "pyyaml",
@@ -146,6 +146,6 @@
       "https://github.com/Oscar-Opemba/trackml-mlops-pipeline": "HTTP 404",
       "https://github.com/Oscar-Opemba/vivasec": "HTTP 404"
     },
-    "last_checked": "2026-10-26T11:09:32Z"
+    "last_checked": "2026-11-30T16:58:16Z"
   }
 }
